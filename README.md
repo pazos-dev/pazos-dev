@@ -1,5 +1,5 @@
-```md
 <!--
+WELCOME
   Luis Pazos | GitHub Profile README
   Repository: https://github.com/pazos-dev/pazos-dev
 -->
@@ -131,4 +131,3 @@ I'm interested in collaborating on software projects, exchanging ideas with othe
 <!-- Keywords: Luis Pazos, pazos-dev, Full Stack Developer,
 JavaScript, TypeScript, React, Node.js, NestJS, PostgreSQL,
 Software Engineering, Clean Architecture -->
-```
