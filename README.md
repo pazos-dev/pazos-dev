@@ -1,133 +1,100 @@
-<!--
-WELCOME
-  Luis Pazos | GitHub Profile README
-  Repository: https://github.com/pazos-dev/pazos-dev
--->
+<!-- GitHub profile README · pazos-dev/pazos-dev -->
 
 <div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,45:312E81,100:06B6D4&height=190&section=header&text=Luis%20Pazos&fontSize=52&fontColor=FFFFFF&fontAlignY=39&desc=Full-Stack%20Developer%20%7C%20Software%20Architecture&descAlignY=60&descSize=17" width="100%" alt="Luis Pazos — Full-Stack Developer and Software Architecture" />
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,45:312E81,100:06B6D4&height=200&section=header&text=Luis%20Pazos&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Software%20Engineering&descAlignY=58&descSize=16" width="100%" alt="Luis Pazos — Full Stack Developer" />
+  # Building software that stays maintainable as it grows.
 
-  <a href="https://github.com/pazos-dev">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=900&color=06B6D4&center=true&vCenter=true&width=650&lines=Building+useful+software%2C+one+commit+at+a+time.;Full+Stack+Developer+%7C+JavaScript+%26+TypeScript;Clean+Code+%E2%80%A2+Software+Architecture+%E2%80%A2+Problem+Solving;Always+learning.+Always+building." alt="Animación de presentación" />
-  </a>
+  **Full-Stack Developer · Backend & Domain Engineering · AI-Assisted Software Development**
 
-  <br/>
+  Based in Montevideo, Uruguay · Open to local and remote opportunities
 
-  <a href="https://github.com/pazos-dev?tab=repositories">
-    <img src="https://img.shields.io/badge/Repositories-18181B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub repositories"/>
-  </a>
-  <a href="https://github.com/pazos-dev?tab=followers">
-    <img src="https://img.shields.io/github/followers/pazos-dev?style=for-the-badge&logo=github&label=Followers&color=312E81" alt="GitHub followers"/>
-  </a>
-  <a href="mailto:luis.pazos.dev@gmail.com">
-    <img src="https://img.shields.io/badge/Contact%20me-06B6D4?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact Luis Pazos"/>
-  </a>
-
+  [LinkedIn](https://www.linkedin.com/in/luis-pazos) · [Email](mailto:luis.pazos.dev@gmail.com) · [Public repositories](https://github.com/pazos-dev?tab=repositories)
 </div>
 
----
+## About me
 
-## 👋 About me
+I'm Luis Pazos, a full-stack developer with a background in Computer Engineering at CUJAE and professional experience in IT infrastructure and technical support.
 
-Hi! I'm **Luis Pazos**, a Computer Science Engineering student at CUJAE and a Full Stack Developer focused on building practical, maintainable software.
+My work focuses on building business applications, reusable domain engines and developer tools. I enjoy solving problems across the entire stack, from database consistency and business rules to accessible, maintainable user interfaces.
 
-I enjoy turning ideas into working applications, designing backend architectures, building modern user interfaces, and understanding how software works under the hood.
+I approach software architecture as a practical engineering discipline: clear boundaries, explicit contracts, testable behavior and trade-offs justified by actual requirements.
 
-- 💻 **Focus:** Full Stack Web Development.
-- ⚙️ **Backend:** Node.js, Express, NestJS and REST APIs.
-- 🎨 **Frontend:** React, TypeScript and modern web technologies.
-- 🗄️ **Databases:** SQL, relational database design and data modeling.
-- 🧠 **Interests:** Clean Architecture, SOLID, design patterns, testing and AI-assisted development.
-- 🚀 **Current focus:** Building real-world applications and improving my software engineering skills.
+## Selected projects
 
-> I believe good software is not just code that works — it's code that other developers can understand, maintain and improve.
+### Public repositories
 
-## 🛠️ Tech stack
+| Project | What it does | Focus |
+| --- | --- | --- |
+| [Contability Core](https://github.com/pazos-dev/contability-core) | Embeddable accounting engine with accounts, journals, accounting periods and monetary operations. | TypeScript, domain modeling, transactions |
+| [Inventory](https://github.com/pazos-dev/inventory) | Reusable inventory engine, designed around stock operations and independently packaged extensions. | TypeScript, inventory consistency, modularity |
+| [Catalog](https://github.com/pazos-dev/catalog) | Catalog engine for articles, categories, attributes, variants, SKUs and compatibility. | TypeScript, domain rules, persistence ports |
+| [Architecture IDE](https://github.com/AndyTechnologies/architecture-ide) | Collaborative open-source project for visualizing and understanding software structure through static analysis and architectural graphs. | Rust, Tree-sitter, architecture visualization |
+| [Pragmatic Engineering](https://github.com/pazos-dev/pragmatic-engineering) | My engineering standard and reusable instructions for AI coding agents, with architectural constraints, testing and review practices. | Agent workflows, TDD, code quality |
+| [BEIM System](https://github.com/pazos-dev/Beim-System) | Multiplatform TypeScript monorepo exploring shared domain packages, web, desktop and mobile applications. | React, Electron, React Native, PostgreSQL |
+| [Portfolio](https://github.com/pazos-dev/porfolio) | Personal developer website under development, built with a pixel-art visual identity. | Astro, React, Tailwind CSS |
 
-### Languages
+### Private projects — active development
 
-<p>
-  <img src="https://skillicons.dev/icons?i=js,ts,html,css" alt="JavaScript, TypeScript, HTML and CSS"/>
-</p>
+| Project | Scope |
+| --- | --- |
+| **System-Tech** · Private | Business management software for mobile phone repair shops. Covers operational workflows such as repair management, inventory and sales. |
+| **Engines** · Private | A monorepo consolidating reusable inventory, catalog and accounting engines, with identity and authorization as an additional area of development. Focused on integration, independent cores, persistence adapters and automated verification. |
 
-### Frontend
+The standalone public engine repositories represent earlier stages of the work now being consolidated in the private monorepo. Projects are at different stages of development; their inclusion here does not imply production readiness.
 
-<p>
-  <img src="https://skillicons.dev/icons?i=react,astro,tailwind,vite" alt="React, Astro, Tailwind CSS and Vite"/>
-</p>
+Some of my most substantial ongoing work is in private repositories. I describe their purpose and technical focus here without exposing proprietary source code, business data or internal implementation details.
 
-### Backend & databases
+## How I engineer software
 
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,postgres,mysql,prisma" alt="Node.js, Express, NestJS, PostgreSQL, MySQL and Prisma"/>
-</p>
+- **Architecture:** Clean Architecture, SOLID, domain modeling, dependency injection, ports and adapters, CQRS where appropriate.
+- **Backend:** explicit business invariants, transactional consistency, idempotency, concurrency control and relational data modeling.
+- **Frontend:** component composition, separation of UI and behavior, typed contracts and predictable state management.
+- **Quality:** test-driven development, unit and integration testing, code reviews, CI and reproducible builds.
+- **Project management:** documented requirements, architectural decisions, bounded tasks, Git branches and pull requests. I favor incremental delivery over speculative abstractions.
 
-### Tools & environment
+## AI-assisted engineering
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,linux,docker,vscode,vite" alt="Git, GitHub, Linux, Docker, VS Code and Vite"/>
-</p>
+I use AI as part of a controlled software engineering workflow, not as a substitute for understanding the system or owning its design.
 
-## 🚀 Featured project
+My workflow uses coding agents, including **Gentle Shell and Gentle AI**, with repository-specific instructions, reusable skills and structured project context.
 
-### 🎬 Multimedia-EA
+```mermaid
+flowchart LR
+    A["Requirements & design"] --> B["Scoped tasks"]
+    B --> C["Agent implementation"]
+    C --> D["Tests & CI"]
+    D --> E["Human review"]
+    E --> F["Merge"]
+    E -->|Changes needed| C
+```
 
-A multimedia catalog project focused on organizing and managing movies, series and their associated metadata.
+- I define the requirements, domain rules, architecture and acceptance criteria.
+- Agents inspect the existing code, follow project instructions and implement scoped changes.
+- I use tests, static checks and review to verify behavior and catch architectural regressions.
+- I retain responsibility for technical decisions, security boundaries and what gets merged.
 
-The project explores database modeling, software architecture and the development of a practical application for managing a multimedia collection.
+My public [Pragmatic Engineering](https://github.com/pazos-dev/pragmatic-engineering) repository documents the standards I use to guide this process.
 
-**Technologies and concepts:** React, TypeScript, Node.js ecosystem, relational databases and maintainable application architecture.
+> AI can accelerate implementation. Engineering judgment determines what should be built and whether it is correct.
 
-<a href="https://github.com/pazos-dev/Multimedia-EA">
-  <img src="https://img.shields.io/badge/View%20repository-18181B?style=for-the-badge&logo=github&logoColor=white" alt="View Multimedia-EA repository"/>
-</a>
+## Technical toolbox
 
-## 📊 GitHub activity
+| Area | Technologies |
+| --- | --- |
+| Languages | TypeScript, JavaScript; Rust in collaborative tooling projects |
+| Frontend | React, TanStack ecosystem, Astro, Tailwind CSS, Vite, Zustand |
+| Backend | Node.js, NestJS, Express, REST APIs |
+| Data | PostgreSQL, MySQL, Prisma, Drizzle |
+| Testing & delivery | Vitest, Playwright, GitHub Actions, Docker, Git |
+| Development environment | Linux, pnpm, monorepos, AI coding agents |
+
+## Let's connect
+
+I'm interested in software development opportunities, particularly full-stack and backend engineering, and collaborations on developer tooling and reusable business systems.
+
+**[LinkedIn](https://www.linkedin.com/in/luis-pazos)** · **[Email me](mailto:luis.pazos.dev@gmail.com)** · **[GitHub](https://github.com/pazos-dev)**
 
 <div align="center">
-
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=pazos-dev&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="Luis Pazos GitHub statistics"/>
-
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pazos-dev&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used programming languages"/>
-
-  <br/>
-
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=pazos-dev&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph"/>
-
+  <sub>Understand the problem. Design the boundaries. Verify the behavior.</sub>
 </div>
-
-## 🌱 What I'm working towards
-
-- 🏗️ Improving my knowledge of software architecture and design patterns.
-- 🧪 Writing more reliable, testable and maintainable applications.
-- 🔌 Building robust APIs and backend services.
-- ⚡ Exploring modern frontend frameworks and full-stack development.
-- 🤖 Using AI-assisted development tools to improve productivity without sacrificing code quality.
-
-## 🤝 Let's connect
-
-I'm interested in collaborating on software projects, exchanging ideas with other developers, and contributing to meaningful solutions.
-
-<div align="center">
-
-  <a href="https://github.com/pazos-dev">
-    <img src="https://img.shields.io/badge/GitHub-pazos--dev-18181B?style=for-the-badge&logo=github" alt="GitHub profile"/>
-  </a>
-  <a href="mailto:luis.pazos.dev@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Luis Pazos"/>
-  </a>
-
-  <br/><br/>
-
-  **Thanks for stopping by!** ⭐
-
-  <sub>Building better software, one step at a time.</sub>
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,55:312E81,100:09090B&height=100&section=footer" width="100%" alt="Decorative footer"/>
-
-<!-- Keywords: Luis Pazos, pazos-dev, Full Stack Developer,
-JavaScript, TypeScript, React, Node.js, NestJS, PostgreSQL,
-Software Engineering, Clean Architecture -->
