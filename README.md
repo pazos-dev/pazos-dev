@@ -10,7 +10,7 @@
 
 <br/>
 
-<a href="https://www.linkedin.com/in/luis-pazos"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://www.linkedin.com/in/luis-pazos-395625416/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:luis.pazos.dev@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://github.com/pazos-dev?tab=repositories"><img src="https://img.shields.io/badge/Repositories-18181B?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/></a>
 <a href="https://github.com/pazos-dev?tab=followers"><img src="https://img.shields.io/github/followers/pazos-dev?style=for-the-badge&logo=github&label=Followers&color=312E81" alt="Followers"/></a>
@@ -187,7 +187,7 @@ I retain responsibility for the architecture, business invariants, quality and f
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/luis-pazos"><img src="https://img.shields.io/badge/LinkedIn-Luis%20Pazos-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://www.linkedin.com/in/luis-pazos-395625416/"><img src="https://img.shields.io/badge/LinkedIn-Luis%20Pazos-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:luis.pazos.dev@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
 **Always learning. Always building.**
